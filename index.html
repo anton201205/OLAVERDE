@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Ola Verde - Vía principal + 2 carriles verticales (corregido)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Ola Verde — Simulación</h1>
+
+  <div class="controls">
+    <button id="startBtn">Iniciar</button>
+    <button id="stopBtn">Detener</button>
+    <label>Vel objetivo (km/h): <input id="speedKmh" type="number" value="40" min="5" max="80"></label>
+    <label>Intersecciones: <input id="nInter" type="number" value="3" min="2" max="8"></label>
+    <label>Separación (m): <input id="spacingM" type="number" value="150" min="80" max="500"></label>
+    <button id="applyBtn">Aplicar / Recalcular ola</button>
+  </div>
+
+  <canvas id="canvas" width="1000" height="520"></canvas>
+
+  <p class="hint">Los autos horizontales (vía principal) tienen prioridad. Si mantienen la velocidad objetivo cruzan en verde.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
